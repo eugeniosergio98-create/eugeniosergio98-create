@@ -19,7 +19,7 @@ Entre em contado comigo:<br>
 :telephone_receiver: (88) 99218 7710 <br>
 :email: E-mail: eugeniosergio98@gmail.com <br>
 <br>
-
+<br>
 Redes Sociais: <br> 
 <a href="https://www.facebook.com/sergio.eugeniodeoliveira?locale=pt_BR" target="_blank">
 <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcThIyz04CCZjOCom7-O-idPWZf50eipTVE7BXjzdENbaA&s=10" alt="logo-facebook"  width="22px"/></a>
@@ -30,23 +30,5 @@ Redes Sociais: <br>
 <br>
 <br>
 <br>
-[![Sergio Eugenio Starts](https://github-readme-stats.vercel.app/api?username=eugeniosergio98-create)](https://github.com/anuraghazra/github-readme-stats)
-<br>
 [![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=eugeniosergio98-create)](https://github.com/anuraghazra/github-readme-stats)
 
-
-
-<!--
-**eugeniosergio98-create/eugeniosergio98-create** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
