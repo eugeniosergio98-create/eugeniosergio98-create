@@ -32,4 +32,4 @@ Redes Sociais: <br>
 <br>
 [![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=eugeniosergio98-create)](https://github.com/anuraghazra/github-readme-stats)
 
-[![Sergio Eugenio stats](https://github-readme-stats.vercel.app/api?username=eugeniosergio98-create)](https://github.com/anuraghazra/github-readme-stats)
+[![Sergio Eugenio stats](https://github-stats-extended.vercel.app/api?username=eugeniosergio98-create)](https://github.com/anuraghazra/github-readme-stats)
